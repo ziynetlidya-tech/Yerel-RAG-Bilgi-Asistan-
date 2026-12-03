@@ -13,31 +13,6 @@ Bu proje, tamamen yerel ortamda (offline/gizlilik odaklı) çalışan, kendi bel
 
 ---
 
-## 📂 Proje Dizin Yapısı
-
-```text
-Yerel-RAG-Bilgi-Asistan--main/
-│
-├── app.py                  # Uygulamanın ana giriş noktası ve kullanıcı arayüzü/akışı
-├── requirements.txt        # Proje için gerekli Python kütüphaneleri
-│
-├── data/                   # Bilgi tabanını oluşturan kaynak belgeler
-│   ├── Bilgisayar.txt
-│   ├── MicrosoftStaj.pdf
-│   ├── Notlar.txt
-│   ├── Sinav.pdf
-│   └── Steganografi.txt
-│
-└── src/                    # Çekirdek uygulama modülleri
-    ├── __init__.py
-    ├── config.py           # Model adları, dosya yolları ve genel ayarlar
-    ├── ingestion.py        # Belgelerin okunması ve parçalara (chunk) ayrılması
-    ├── database.py         # Vektör veritabanı yönetimi ve indeksleme
-    └── rag_engine.py       # Sorgu işleme, bağlam getirme ve yanıt üretme motoru
-```
-
----
-
 ## 🛠️ Kurulum
 
 Projeyi yerel bilgisayarınızda çalıştırmak için aşağıdaki adımları takip edin:
